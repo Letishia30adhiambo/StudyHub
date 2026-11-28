@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learning Space | SH StudyHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="index.html" class="logo">🎓 SH<span>StudyHub</span></a>
+
+  <nav id="navMenu">
+    <a href="index.html">Home</a>
+    <a href="courses.html">Courses</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="learn.html" class="nav-btn">Learning Space</a>
+  </nav>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+</header>
+
+<section class="page-hero">
+  <span class="badge">🚀 YOUR LEARNING SPACE</span>
+  <h1>Let's learn <span>something new.</span></h1>
+  <p>Choose a topic, explore a lesson and test your knowledge.</p>
+</section>
+
+<section class="learning-section">
+
+  <div class="learning-welcome">
+    <div>
+      <h2 id="welcomeTitle">Welcome to your learning space! 👋</h2>
+      <p id="welcomeText">Choose a subject below to begin your learning journey.</p>
+    </div>
+    <div class="learning-icon">📖</div>
+  </div>
+
+  <div class="section-heading">
+    <h2>Choose a subject</h2>
+    <p>Select a course to explore its learning content.</p>
+  </div>
+
+  <div class="learning-categories">
+    <button class="learning-tab active" data-course="web">💻 Web Development</button>
+    <button class="learning-tab" data-course="science">🔬 Science</button>
+    <button class="learning-tab" data-course="math">📐 Mathematics</button>
+    <button class="learning-tab" data-course="business">💼 Business</button>
+    <button class="learning-tab" data-course="design">🎨 Graphic Design</button>
+    <button class="learning-tab" data-course="english">📝 English</button>
+  </div>
+
+  <div class="lesson-card">
+    <span class="badge" id="lessonCategory">TECHNOLOGY</span>
+    <h2 id="lessonTitle">Introduction to Web Development</h2>
+    <p id="lessonDescription">
+      Learn how websites are created using HTML, CSS and JavaScript.
+    </p>
+
+    <div class="lesson-content" id="lessonContent">
+      <h3>📘 Lesson 1: The three building blocks</h3>
+
+      <div class="lesson-item">
+        <h4>🧱 HTML — Structure</h4>
+        <p>HTML creates the structure and content of a webpage, such as headings, paragraphs, links and images.</p>
+      </div>
+
+      <div class="lesson-item">
+        <h4>🎨 CSS — Design</h4>
+        <p>CSS controls how your webpage looks, including colors, layouts, spacing and fonts.</p>
+      </div>
+
+      <div class="lesson-item">
+        <h4>⚡ JavaScript — Interaction</h4>
+        <p>JavaScript makes webpages interactive by responding to actions and changing content.</p>
+      </div>
+
+      <div class="code-example">
+        <h4>Your first HTML heading</h4>
+        <pre><code>&lt;h1&gt;Hello, learner!&lt;/h1&gt;</code></pre>
+      </div>
+
+      <div class="practice-box">
+        <h3>🧠 Quick Practice</h3>
+        <<p>Which language is used to structure the content of a webpage?</p>
+
+        <div class="quiz-options">
+          <button class="quiz-option" data-answer="wrong">CSS</button>
+          <button class="quiz-option" data-answer="correct">HTML</button>
+          <button class="quiz-option" data-answer="wrong">JavaScript</button>
+        </div>
+
+        <p id="quizFeedback" class="quiz-feedback"></p>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<section class="cta">
+  <h2>Keep going. You're making progress!</h2>
+  <p>Learning a little every day can make a big difference.</p>
+  <a href="courses.html" class="primary-btn">Discover More Courses →</a>
+</section>
+
+<footer>
+  <div class="footer-logo">🎓 SH StudyHub</div>
+  <p>Learn. Practice. Grow.</p>
+  <p class="creator">🚀 Built with passion by <strong>CodeCrafters</strong></p>
+  <p class="copyright">© 2026 StudyHub • CodeCrafters</p>
+</footer>
+
+<script src="script.js"></script>
+<script src="learn.js"></script>
+</body>
+</html>

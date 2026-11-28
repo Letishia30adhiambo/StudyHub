@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses | SH StudyHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="index.html" class="logo">🎓 SH<span>StudyHub</span></a>
+
+  <nav id="navMenu">
+    <a href="index.html">Home</a>
+    <a href="courses.html" class="current">Courses</a>
+    <a href="about.html">About</a>
+    <a href="learn.html" class="nav-btn">Start Learning</a>
+  </nav>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+</header>
+
+<section class="page-hero">
+  <span class="badge">📚 EXPLORE YOUR POTENTIAL</span>
+  <h1>Discover your next <span>skill.</span></h1>
+  <p>Explore exciting subjects, learn at your own pace and build skills for your future.</p>
+</section>
+
+<section class="courses-section">
+  <div class="section-heading">
+    <h2>Explore Our Courses</h2>
+    <p>Choose a subject that inspires you.</p>
+  </div>
+
+  <div class="course-search">
+    <input type="text" id="courseSearch" placeholder="🔍 Search for a course...">
+  </div>
+
+  <div class="course-grid" id="courseGrid">
+
+    <div class="course-card">
+      <div class="course-image coding">💻</div>
+      <span class="course-tag">Technology</span>
+      <h3>Web Development</h3>
+      <p>Learn HTML, CSS and JavaScript to build beautiful websites.</p>
+      <div class="course-meta">📖 Beginner · 🌟 Practical skills</div>
+      <a href="learn.html?course=web" class="course-btn">Explore Course →</a>
+    </div>
+
+    <div class="course-card">
+      <div class="course-image science">🔬</div>
+      <span class="course-tag">Science</span>
+      <h3>Science</h3>
+      <p>Discover scientific concepts and understand the world around you.</p>
+      <div class="course-meta">📖 Learning · 🧪 Discovery</div>
+      <a href="learn.html?course=science" class="course-btn">Explore Course →</a>
+    </div>
+
+    <div class="course-card">
+      <div class="course-image math">📐</div>
+      <span class="course-tag">Mathematics</span>
+      <h3>Mathematics</h3>
+      <p>Develop problem-solving skills and master important math concepts.</p>
+      <div class="course-meta">📖 Practice · 🧠 Logic</div>
+      <a href="learn.html?course=math" class="course-btn">Explore Course →</a>
+    </div>
+
+    <div class="course-card">
+      <div class="course-image business">💼</div>
+      <span class="course-tag">Business</span>
+      <h3>Entrepreneurship</h3>
+      <p>Explore ideas, business skills and how to build your own projects.</p>
+      <div class="course-meta">📖 Ideas · 🚀 Innovation</div>
+      <a href="learn.html?course=business" class="course-btn">Explore Course →</a>
+    </div>
+
+    <div class="course-card">
+      <div class="course-image design">🎨</div>
+      <span class="course-tag">Creativity</span>
+      <h3>Graphic Design</h3>
+      <p>Explore color, creativity, visual communication and design.</p>
+      <div class="course-meta">📖 Creative · ✨ Design</div>
+      <a href="learn.html?course=design" class="course-btn">Explore Course →</a>
+    </div>
+
+    <div class="course-card">
+      <div class="course-image english">📝</div>
+      <span class="course-tag">Languages</span>
+      <h3>English Skills</h3>
+      <p>Improve writing, grammar, communication and vocabulary.</p>
+      <div class="course-meta">📖 Language · 💬 Communication</div>
+      <a href="learn.html?course=english" class="course-btn">Explore Course →</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Learning opens new doors.</h2>
+  <p>Start today and take one step closer to your dreams.</p>
+  <a href="learn.html" class="primary-btn">Start Learning 🚀</a>
+</section>
+
+<footer>
+  <div class="footer-logo">🎓 SH StudyHub</div>
+  <p>Learn. Practice. Grow.</p>
+  <p class="creator">🚀 Built with passion by <strong>CodeCrafters</strong></p>
+  <p class="copyright">© 2026 StudyHub • CodeCrafters</p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  const search = document.getElementById("courseSearch");
+  const cards = document.querySelectorAll(".course-card");
+
+  search.addEventListener("input", () => {
+    const value = search.value.toLowerCase();
+
+    cards.forEach(card => {
+      card.style.display = card.textContent.toLowerCase().includes(value)
+        ? ""
+        : "none";
+    });
+  });
+</script>
+
+</body>
+</html>
